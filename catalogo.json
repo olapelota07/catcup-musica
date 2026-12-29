@@ -1,0 +1,795 @@
+{
+ "version": 1,
+ "canciones": [
+  {
+   "archivo": "bossa-nova",
+   "titulo": "Bossa Nova",
+   "autor": "Joth",
+   "estilo": "Bossa y tiendas",
+   "ms": 59611,
+   "bytes": 698450,
+   "sha256": "ce7cfccd0047fe5b8de61abb56cfb544e2bac4ed564574e7609602002c22214e",
+   "ficha": "https://opengameart.org/content/bossa-nova"
+  },
+  {
+   "archivo": "shop-theme",
+   "titulo": "Shop Theme",
+   "autor": "CleytonKauffman",
+   "estilo": "Bossa y tiendas",
+   "ms": 176039,
+   "bytes": 2438065,
+   "sha256": "36a796f9163018a1173f7254634eacc66112ec399e3fabcb651d90db88bd7849",
+   "ficha": "https://opengameart.org/content/shop-theme"
+  },
+  {
+   "archivo": "two-left-socks",
+   "titulo": "Two Left Socks",
+   "autor": "congusbongus",
+   "estilo": "Bossa y tiendas",
+   "ms": 200224,
+   "bytes": 1954910,
+   "sha256": "3b2eed1a58b96bfbbaf7b2dcc37850d8cd7e2f07586fc01c1141edb54c056e99",
+   "ficha": "https://opengameart.org/content/two-left-socks"
+  },
+  {
+   "archivo": "mad-bossa",
+   "titulo": "Mad Bossa",
+   "autor": "Spring Spring",
+   "estilo": "Bossa y tiendas",
+   "ms": 104657,
+   "bytes": 1540642,
+   "sha256": "26c93106597db098b08a16abe57a0a31992bdf616e56c13bdf4339218d562785",
+   "ficha": "https://opengameart.org/content/mad-bossa"
+  },
+  {
+   "archivo": "bossa-shop-theme-in-low-fi-and-hd-1",
+   "titulo": "Bossa Shop Theme (Low-Fi)",
+   "autor": "SpringySpringo",
+   "estilo": "Bossa y tiendas",
+   "ms": 96019,
+   "bytes": 1167323,
+   "sha256": "4b2d931ead311752d999f3be483ff9da7c952485cdae976c4a4ebee181f33916",
+   "ficha": "https://opengameart.org/content/bossa-shop-theme-in-low-fi-and-hd"
+  },
+  {
+   "archivo": "bossa-shop-theme-in-low-fi-and-hd-2",
+   "titulo": "Bossa Shop Theme",
+   "autor": "SpringySpringo",
+   "estilo": "Bossa y tiendas",
+   "ms": 87156,
+   "bytes": 1022455,
+   "sha256": "5e5d159df35b61666f44653a26f93dfeca18c0f2b0056d1699d38ca4685064be",
+   "ficha": "https://opengameart.org/content/bossa-shop-theme-in-low-fi-and-hd"
+  },
+  {
+   "archivo": "bossa-town",
+   "titulo": "Bossa Town",
+   "autor": "KarateStudios",
+   "estilo": "Bossa y tiendas",
+   "ms": 96000,
+   "bytes": 927722,
+   "sha256": "07a9533aff1796f63b048aedb5ed4fd7ebac2063de2493719834877b380c7269",
+   "ficha": "https://opengameart.org/content/bossa-town"
+  },
+  {
+   "archivo": "furniture-shop",
+   "titulo": "Furniture Shop",
+   "autor": "SkyleTheFrench",
+   "estilo": "Bossa y tiendas",
+   "ms": 40367,
+   "bytes": 503292,
+   "sha256": "0afb91b77e8370813f3ab196d825f9f612ece76eb7a84b621051f4340169d56b",
+   "ficha": "https://opengameart.org/content/furniture-shop"
+  },
+  {
+   "archivo": "urban-shop",
+   "titulo": "Urban Shop",
+   "autor": "MintoDog",
+   "estilo": "Bossa y tiendas",
+   "ms": 83478,
+   "bytes": 1167781,
+   "sha256": "d9f8ac33b71e924df721bb5d7722047e4e15a0bf83e66e886f8800a8f99565bf",
+   "ficha": "https://opengameart.org/content/urban-shop"
+  },
+  {
+   "archivo": "chill-lofi-inspired",
+   "titulo": "Chill lofi inspired",
+   "autor": "omfgdude",
+   "estilo": "Tranquilas y lofi",
+   "ms": 123167,
+   "bytes": 1415192,
+   "sha256": "2b0275314057879dd738b10d0d819ec89adca33eac0ef6c67bb4499b59b79dd2",
+   "ficha": "https://opengameart.org/content/chill-lofi-inspired"
+  },
+  {
+   "archivo": "lofi-compilation-1",
+   "titulo": "A cup of tea",
+   "autor": "TAD",
+   "estilo": "Tranquilas y lofi",
+   "ms": 168751,
+   "bytes": 1850530,
+   "sha256": "bff38a3e783a1b74113a333e89e868182d13cb182b8895f49233f56b23e3a0b1",
+   "ficha": "https://opengameart.org/content/lofi-compilation"
+  },
+  {
+   "archivo": "lofi-compilation-2",
+   "titulo": "Cue",
+   "autor": "TAD",
+   "estilo": "Tranquilas y lofi",
+   "ms": 146599,
+   "bytes": 1780363,
+   "sha256": "1ae37df00a084be6c59d2a5d6b412c3d83b0e84dbe2f5ae23acd7920a13c381c",
+   "ficha": "https://opengameart.org/content/lofi-compilation"
+  },
+  {
+   "archivo": "lofi-compilation-3",
+   "titulo": "Bartender",
+   "autor": "TAD",
+   "estilo": "Tranquilas y lofi",
+   "ms": 246674,
+   "bytes": 2638254,
+   "sha256": "a6ef02872bc77716b1c146fb0646f6853f2970bac7251dbd3d6b5b5c7b26481d",
+   "ficha": "https://opengameart.org/content/lofi-compilation"
+  },
+  {
+   "archivo": "lofi-compilation-4",
+   "titulo": "Cat caffe",
+   "autor": "TAD",
+   "estilo": "Tranquilas y lofi",
+   "ms": 133016,
+   "bytes": 1685036,
+   "sha256": "872a9c3f2e49d426910168ad1602c3a379331b4043e8750d8c51df2d92678673",
+   "ficha": "https://opengameart.org/content/lofi-compilation"
+  },
+  {
+   "archivo": "lofi-compilation-5",
+   "titulo": "Rainy Forest",
+   "autor": "TAD",
+   "estilo": "Tranquilas y lofi",
+   "ms": 99553,
+   "bytes": 1069431,
+   "sha256": "56709904bf63f24aabbf99e26e8f72d31daee9f223fea80eefb2ddc1aca70a4f",
+   "ficha": "https://opengameart.org/content/lofi-compilation"
+  },
+  {
+   "archivo": "lofi-compilation-6",
+   "titulo": "Countryside",
+   "autor": "TAD",
+   "estilo": "Tranquilas y lofi",
+   "ms": 92186,
+   "bytes": 1047120,
+   "sha256": "4b47050ffedfa9920f1f95c28ebadeb27f6b37a6276567fd31d4f5f35bfb9dab",
+   "ficha": "https://opengameart.org/content/lofi-compilation"
+  },
+  {
+   "archivo": "lofi-compilation-7",
+   "titulo": "Oceanside",
+   "autor": "TAD",
+   "estilo": "Tranquilas y lofi",
+   "ms": 102609,
+   "bytes": 1270595,
+   "sha256": "ee33d50b727b9d804f8d93ba101dd0995fcdb80d741f07250ccb76b7d03c08f7",
+   "ficha": "https://opengameart.org/content/lofi-compilation"
+  },
+  {
+   "archivo": "lofi-compilation-8",
+   "titulo": "Florist",
+   "autor": "TAD",
+   "estilo": "Tranquilas y lofi",
+   "ms": 113006,
+   "bytes": 1365110,
+   "sha256": "12790f415f734f780b8cee506565ad0e9828f99116b31e7e7f9a2dbac5f53f10",
+   "ficha": "https://opengameart.org/content/lofi-compilation"
+  },
+  {
+   "archivo": "lofi-compilation-9",
+   "titulo": "Morning rain",
+   "autor": "TAD",
+   "estilo": "Tranquilas y lofi",
+   "ms": 64052,
+   "bytes": 838913,
+   "sha256": "e221f3f3fa15a1f2d313830707ae65373e8840600307d7bb86c7f8625c36106d",
+   "ficha": "https://opengameart.org/content/lofi-compilation"
+  },
+  {
+   "archivo": "november-snow",
+   "titulo": "November Snow",
+   "autor": "cynicmusic",
+   "estilo": "Tranquilas y lofi",
+   "ms": 349507,
+   "bytes": 4793462,
+   "sha256": "4f60ee1a35b9d5014225d7b0099050b309f0f3db25d686817d33c9c4fcb852a8",
+   "ficha": "https://opengameart.org/content/november-snow"
+  },
+  {
+   "archivo": "lofi-hip-hop",
+   "titulo": "Lofi hip hop",
+   "autor": "omfgdude",
+   "estilo": "Tranquilas y lofi",
+   "ms": 150178,
+   "bytes": 888922,
+   "sha256": "29269d6683e9aac2f76dbf0371ff84ccd51b98e87a0e9e21c8eeae3e35056d7f",
+   "ficha": "https://opengameart.org/content/lofi-hip-hop"
+  },
+  {
+   "archivo": "midnight-cruiser",
+   "titulo": "Midnight Cruiser",
+   "autor": "Zane Little Music",
+   "estilo": "Tranquilas y lofi",
+   "ms": 144408,
+   "bytes": 1545239,
+   "sha256": "497fe3b9e5bf418008b9008ea40b9a99ec241d347bf11d8b42c69a36a5ccf455",
+   "ficha": "https://opengameart.org/content/midnight-cruiser"
+  },
+  {
+   "archivo": "lofi-again",
+   "titulo": "Lofi again",
+   "autor": "omfgdude",
+   "estilo": "Tranquilas y lofi",
+   "ms": 87812,
+   "bytes": 862124,
+   "sha256": "807c8172183a615e55c34ce97c7bfc81ed3ffe70c24f00698894a7bec242bca0",
+   "ficha": "https://opengameart.org/content/lofi-again"
+  },
+  {
+   "archivo": "since-2-am",
+   "titulo": "Since 2 A.M.",
+   "autor": "TAD",
+   "estilo": "Tranquilas y lofi",
+   "ms": 256575,
+   "bytes": 2982992,
+   "sha256": "a0c72e488d7491270e285777678dd0cd90ed87f359c918fb8d616d0dfaca6df4",
+   "ficha": "https://opengameart.org/content/since-2-am"
+  },
+  {
+   "archivo": "broken-glimmers",
+   "titulo": "Broken Glimmers",
+   "autor": "Tsorthan Grove",
+   "estilo": "Tranquilas y lofi",
+   "ms": 209319,
+   "bytes": 1596648,
+   "sha256": "1037bf83f184915ba01738ec2b88725587c0dc7e2cb2cd4eeda523bafcb5fe1b",
+   "ficha": "https://opengameart.org/content/broken-glimmers"
+  },
+  {
+   "archivo": "chill-main-menu-music",
+   "titulo": "Chill Main Menu music",
+   "autor": "HaelDB",
+   "estilo": "Tranquilas y lofi",
+   "ms": 99011,
+   "bytes": 1079240,
+   "sha256": "d5000a28824a2a3e14457a5b508e3d36f77bb9de200f0c0dcad7665230bd71bc",
+   "ficha": "https://opengameart.org/content/chill-main-menu-music"
+  },
+  {
+   "archivo": "funky-hip-hop-lofi-jam",
+   "titulo": "Funky Hip Hop Lofi Jam",
+   "autor": "omfgdude",
+   "estilo": "Tranquilas y lofi",
+   "ms": 189349,
+   "bytes": 2343985,
+   "sha256": "78b0d17915fb1fbfcb261ab41fdb8b6ca0ec5253a536b4aafdddd613a1be9d75",
+   "ficha": "https://opengameart.org/content/funky-hip-hop-lofi-jam"
+  },
+  {
+   "archivo": "summer-sunday",
+   "titulo": "Summer Sunday",
+   "autor": "celestialghost8",
+   "estilo": "Alegres",
+   "ms": 64180,
+   "bytes": 783671,
+   "sha256": "c796cffd1fc28a5d3a4e14c6c7de4f28d20decafc8ed3cfbf64e66733765bdcc",
+   "ficha": "https://opengameart.org/content/summer-sunday"
+  },
+  {
+   "archivo": "summertown",
+   "titulo": "SummerTown",
+   "autor": "LushoGames",
+   "estilo": "Alegres",
+   "ms": 103246,
+   "bytes": 1306809,
+   "sha256": "c2e9b61342f23a4a48dcc3a1672fc393af0a37b39d743222f21163e5727af137",
+   "ficha": "https://opengameart.org/content/summertown"
+  },
+  {
+   "archivo": "happy-ukelele-island-surfing-theme",
+   "titulo": "Happy Ukelele Island Surfing Theme",
+   "autor": "Tarush Singhal",
+   "estilo": "Alegres",
+   "ms": 135811,
+   "bytes": 1885958,
+   "sha256": "6313fb554a0b886b3578de7de09c319d0fba092838e3dcf1cdb463d3d761a15f",
+   "ficha": "https://opengameart.org/content/happy-ukelele-island-surfing-theme"
+  },
+  {
+   "archivo": "bleu",
+   "titulo": "Bleu",
+   "autor": "Loyalty Freak Music",
+   "estilo": "Alegres",
+   "ms": 210947,
+   "bytes": 2404657,
+   "sha256": "92120b2e74ee17e648162144d20d2f24265ac8cdcb236d33fc40e6f9c2ce382a",
+   "ficha": "https://opengameart.org/content/bleu"
+  },
+  {
+   "archivo": "ukulele-forest-beginning-loop-and-end",
+   "titulo": "Ukulele Forest",
+   "autor": "StarNinjas",
+   "estilo": "Alegres",
+   "ms": 15177,
+   "bytes": 192910,
+   "sha256": "a4384f5ee945f3c1c1a50e76e2fb9d28cf54364cf30a00c12fe6d6f8e751ab0c",
+   "ficha": "https://opengameart.org/content/ukulele-forest-beginning-loop-and-end"
+  },
+  {
+   "archivo": "apple-cider",
+   "titulo": "Apple Cider",
+   "autor": "Zane Little Music",
+   "estilo": "Alegres",
+   "ms": 199844,
+   "bytes": 2553918,
+   "sha256": "82943cc165c35491e9deade301bf57dd95409788b101664cc7cff5a3352b63ab",
+   "ficha": "https://opengameart.org/content/apple-cider"
+  },
+  {
+   "archivo": "gone-fishin",
+   "titulo": "Gone Fishin'",
+   "autor": "You're Perfect Studio",
+   "estilo": "Alegres",
+   "ms": 107712,
+   "bytes": 1423315,
+   "sha256": "3fe45a78ba36ac34ad97acfa03829f88a2e6652fda3175b476a345ffaf222d24",
+   "ficha": "https://opengameart.org/content/gone-fishin"
+  },
+  {
+   "archivo": "happy-adventure-loop",
+   "titulo": "Happy Adventure",
+   "autor": "TinyWorlds",
+   "estilo": "Alegres",
+   "ms": 46787,
+   "bytes": 516386,
+   "sha256": "93c1016cb225f45c1c95a7984f87a77aa3ee6c1232fa70d8e581ef0e07703010",
+   "ficha": "https://opengameart.org/content/happy-adventure-loop"
+  },
+  {
+   "archivo": "childrens-march-theme",
+   "titulo": "Children's March Theme",
+   "autor": "CleytonKauffman",
+   "estilo": "Alegres",
+   "ms": 64052,
+   "bytes": 844163,
+   "sha256": "8d9cc5becee71c63040b824ffc7a81d6922c02c117343df13dbdd210f7d9db2f",
+   "ficha": "https://opengameart.org/content/childrens-march-theme"
+  },
+  {
+   "archivo": "sunset-plains",
+   "titulo": "Sunset Plains",
+   "autor": "Yoiyami",
+   "estilo": "Alegres",
+   "ms": 329680,
+   "bytes": 4099442,
+   "sha256": "910fbeaef675627d68a5db843eedba6c719ba1546adfe09479a104aff0022785",
+   "ficha": "https://opengameart.org/content/sunset-plains"
+  },
+  {
+   "archivo": "raspberry-jam",
+   "titulo": "Raspberry Jam",
+   "autor": "congusbongus",
+   "estilo": "Funk y jazz",
+   "ms": 174566,
+   "bytes": 1796208,
+   "sha256": "acad413294e4b63d25c26a62acab814df18c14c9ecdb0848616e35c6205d0f07",
+   "ficha": "https://opengameart.org/content/raspberry-jam"
+  },
+  {
+   "archivo": "rhythm-factory",
+   "titulo": "Rhythm Factory",
+   "autor": "Zane Little Music",
+   "estilo": "Funk y jazz",
+   "ms": 223791,
+   "bytes": 3193476,
+   "sha256": "325f4aea12e2326b33ef678b4d9fe40e4069cc5f4da5bd8546391ff3a9288f9c",
+   "ficha": "https://opengameart.org/content/rhythm-factory"
+  },
+  {
+   "archivo": "jazzy-blues",
+   "titulo": "Jazzy blues",
+   "autor": "LushoGames",
+   "estilo": "Funk y jazz",
+   "ms": 52584,
+   "bytes": 648995,
+   "sha256": "a3a9a8ab65fa3987d41a455de66c8a62c09017148d2f68cd9b2c5211a57b62ab",
+   "ficha": "https://opengameart.org/content/jazzy-blues"
+  },
+  {
+   "archivo": "funked-up",
+   "titulo": "Funked Up",
+   "autor": "Joth",
+   "estilo": "Funk y jazz",
+   "ms": 66273,
+   "bytes": 903604,
+   "sha256": "2aa656f8f37795abe10368fdded142700f4867e6cc3aafb092b81a4cad4bbfff",
+   "ficha": "https://opengameart.org/content/funked-up"
+  },
+  {
+   "archivo": "rhythm-garden",
+   "titulo": "Rhythm Garden",
+   "autor": "congusbongus",
+   "estilo": "Funk y jazz",
+   "ms": 207170,
+   "bytes": 2747023,
+   "sha256": "326dbc5429c9d161326a8fb6a26588e2be1b05eda74a99c3272932e7a2636a33",
+   "ficha": "https://opengameart.org/content/rhythm-garden"
+  },
+  {
+   "archivo": "wednesday-night-funk-fusion",
+   "titulo": "Wednesday Night",
+   "autor": "Zane Little Music",
+   "estilo": "Funk y jazz",
+   "ms": 176640,
+   "bytes": 2490218,
+   "sha256": "bb1d20ba5453ff1cd41a900dacea43f85cd8191bc12fe498411454cc217b027f",
+   "ficha": "https://opengameart.org/content/wednesday-night-funk-fusion"
+  },
+  {
+   "archivo": "mocha-frapp",
+   "titulo": "Mocha Frapp",
+   "autor": "Pro Sensory",
+   "estilo": "Funk y jazz",
+   "ms": 129907,
+   "bytes": 1614994,
+   "sha256": "5c3525f63ca42214b05b7fdac2541c691afd90392aeaada98937d9dcef9e5635",
+   "ficha": "https://opengameart.org/content/mocha-frapp"
+  },
+  {
+   "archivo": "one-step-at-a-time",
+   "titulo": "One Step at a time",
+   "autor": "Pro Sensory",
+   "estilo": "Funk y jazz",
+   "ms": 154514,
+   "bytes": 2259565,
+   "sha256": "983b726eecbea1ec79d632ad5b07f695d2fba4b59900c2320da616234f119b13",
+   "ficha": "https://opengameart.org/content/one-step-at-a-time"
+  },
+  {
+   "archivo": "funky-house",
+   "titulo": "Funky House",
+   "autor": "Of Far Different Nature",
+   "estilo": "Electrónica y synthwave",
+   "ms": 68716,
+   "bytes": 946269,
+   "sha256": "f982575f230a203791946866535eae07ce875dc6b2c2489ddeef884be4f87c25",
+   "ficha": "https://opengameart.org/content/funky-house"
+  },
+  {
+   "archivo": "winning-the-race",
+   "titulo": "Winning the Race",
+   "autor": "section31",
+   "estilo": "Electrónica y synthwave",
+   "ms": 139048,
+   "bytes": 1731904,
+   "sha256": "fba7f58f8824959cf7d5944a838d158f48aeddf880714e0cdf941d6c9ce00f7e",
+   "ficha": "https://opengameart.org/content/winning-the-race"
+  },
+  {
+   "archivo": "midnight-drive",
+   "titulo": "Midnight Drive",
+   "autor": "congusbongus",
+   "estilo": "Electrónica y synthwave",
+   "ms": 203577,
+   "bytes": 1895367,
+   "sha256": "4bf214a984341616dda4d2448c3bd82d1681306c04e6bf2b451f232c15bde613",
+   "ficha": "https://opengameart.org/content/midnight-drive"
+  },
+  {
+   "archivo": "synth-wave",
+   "titulo": "Synth Wave",
+   "autor": "Pro Sensory",
+   "estilo": "Electrónica y synthwave",
+   "ms": 192052,
+   "bytes": 2727475,
+   "sha256": "263389ccb2625ea92a7d0badb8d1d7867cd24ab3957264bca9b403c0dd0fcdb3",
+   "ficha": "https://opengameart.org/content/synth-wave"
+  },
+  {
+   "archivo": "calm-relax-1-synthwave-421k",
+   "titulo": "Calm Relax 1",
+   "autor": "cynicmusic",
+   "estilo": "Electrónica y synthwave",
+   "ms": 153067,
+   "bytes": 1886958,
+   "sha256": "430d9e76e868d7b3aeb48139e0b7a97ace383a46557728ad71e997dbd9bc1eae",
+   "ficha": "https://opengameart.org/content/calm-relax-1-synthwave-421k"
+  },
+  {
+   "archivo": "shortcuts",
+   "titulo": "Shortcuts",
+   "autor": "Zane Little Music",
+   "estilo": "Electrónica y synthwave",
+   "ms": 289489,
+   "bytes": 4120395,
+   "sha256": "750db3cfd23e56f984d12cd995e2172298953318d56b7adf67782455f8969ce3",
+   "ficha": "https://opengameart.org/content/shortcuts"
+  },
+  {
+   "archivo": "dance-music-pack-1",
+   "titulo": "The Celebrity",
+   "autor": "Umplix",
+   "estilo": "Electrónica y synthwave",
+   "ms": 69956,
+   "bytes": 1018465,
+   "sha256": "1ee0c0bdbdddc6dbd939bf030335ed5f52f9fb19523e60b540e44e94af5a0b5d",
+   "ficha": "https://opengameart.org/content/dance-music-pack"
+  },
+  {
+   "archivo": "dance-music-pack-2",
+   "titulo": "The Celebrity V2",
+   "autor": "Umplix",
+   "estilo": "Electrónica y synthwave",
+   "ms": 17607,
+   "bytes": 244989,
+   "sha256": "5d1ab30b091e050c686cf26a949f639b27648105cb87d197fb5eea1f1c0560d7",
+   "ficha": "https://opengameart.org/content/dance-music-pack"
+  },
+  {
+   "archivo": "dance-music-pack-3",
+   "titulo": "Silent Dance Floor",
+   "autor": "Umplix",
+   "estilo": "Electrónica y synthwave",
+   "ms": 87406,
+   "bytes": 1160732,
+   "sha256": "d1def57589c38fb41449dd97e939e23d7374c609c0881882ac9b6d9b48375bcb",
+   "ficha": "https://opengameart.org/content/dance-music-pack"
+  },
+  {
+   "archivo": "dance-music-pack-4",
+   "titulo": "Twin Layers",
+   "autor": "Umplix",
+   "estilo": "Electrónica y synthwave",
+   "ms": 113607,
+   "bytes": 1428114,
+   "sha256": "701135fc42eab9c3f79217194237af08dd4086b7072b46c28cb02d444e79d05d",
+   "ficha": "https://opengameart.org/content/dance-music-pack"
+  },
+  {
+   "archivo": "dance-music-pack-5",
+   "titulo": "Can't Resist the Groove",
+   "autor": "Umplix",
+   "estilo": "Electrónica y synthwave",
+   "ms": 96157,
+   "bytes": 1453290,
+   "sha256": "2e6b916e242031bc22f185485ebce4153f3329ae642574c20f6805f012ba4d54",
+   "ficha": "https://opengameart.org/content/dance-music-pack"
+  },
+  {
+   "archivo": "emotional-piano-loop",
+   "titulo": "Emotional piano loop",
+   "autor": "extenz",
+   "estilo": "Piano y emotivas",
+   "ms": 27899,
+   "bytes": 288779,
+   "sha256": "374fe2a555fbe36703c524fca3b77cd3d69f91286652669f9bd7d3e8687557ac",
+   "ficha": "https://opengameart.org/content/emotional-piano-loop"
+  },
+  {
+   "archivo": "another-august",
+   "titulo": "Another August",
+   "autor": "cynicmusic",
+   "estilo": "Piano y emotivas",
+   "ms": 206565,
+   "bytes": 2745015,
+   "sha256": "14afc62117fe4b0ad3d12de7ece85d0becbe0bf49c17f1dbf03bcfb84b8f8037",
+   "ficha": "https://opengameart.org/content/another-august"
+  },
+  {
+   "archivo": "bluebonnet",
+   "titulo": "Bluebonnet",
+   "autor": "Kistol",
+   "estilo": "Piano y emotivas",
+   "ms": 126901,
+   "bytes": 1489348,
+   "sha256": "ee6ac78361daf49a2adc32bc529282906c616e650a9160d08466cb358f434b01",
+   "ficha": "https://opengameart.org/content/bluebonnet"
+  },
+  {
+   "archivo": "at-home-orchestral",
+   "titulo": "At Home",
+   "autor": "Wolfgang_",
+   "estilo": "Piano y emotivas",
+   "ms": 74318,
+   "bytes": 1085132,
+   "sha256": "ecc6068478abe2208587b67df43bfd58fc3092bf731c9fd21811ede367a360f9",
+   "ficha": "https://opengameart.org/content/at-home-orchestral"
+  },
+  {
+   "archivo": "waiting-ii",
+   "titulo": "Waiting II",
+   "autor": "Kistol",
+   "estilo": "Piano y emotivas",
+   "ms": 98413,
+   "bytes": 1164441,
+   "sha256": "dac50631b1f21ad97cea8aa64d4d7d3e15e64697154614b05f8c1a9972c024e4",
+   "ficha": "https://opengameart.org/content/waiting-ii"
+  },
+  {
+   "archivo": "sad-orchestral-theme",
+   "titulo": "Sad orchestral theme",
+   "autor": "obscure music",
+   "estilo": "Piano y emotivas",
+   "ms": 316321,
+   "bytes": 4147194,
+   "sha256": "b8544d9c5d74ed206438d4a1511a11c1454a47c984572fe92ba2c7725281a847",
+   "ficha": "https://opengameart.org/content/sad-orchestral-theme"
+  },
+  {
+   "archivo": "the-field-of-dreams",
+   "titulo": "The Field Of Dreams",
+   "autor": "pauliuw",
+   "estilo": "Épicas y de cine",
+   "ms": 84637,
+   "bytes": 1181098,
+   "sha256": "d853f53f7777e63e69fece2bf75dddfd803019c51053345aac50d0102cc3316f",
+   "ficha": "https://opengameart.org/content/the-field-of-dreams"
+  },
+  {
+   "archivo": "new-sunrise-1",
+   "titulo": "New Sunrise",
+   "autor": "nene",
+   "estilo": "Épicas y de cine",
+   "ms": 43102,
+   "bytes": 609516,
+   "sha256": "f4ac79038546cc4f51b21148bfe2aa98566354c7e71c2a52a4fbfb1fa09d636a",
+   "ficha": "https://opengameart.org/content/new-sunrise"
+  },
+  {
+   "archivo": "new-sunrise-2",
+   "titulo": "New Sunrise V2",
+   "autor": "nene",
+   "estilo": "Épicas y de cine",
+   "ms": 136803,
+   "bytes": 1815076,
+   "sha256": "4dd13713e8247a716f5e1b20df8807ffb0370bdd23c30611f2f034a454d77c27",
+   "ficha": "https://opengameart.org/content/new-sunrise"
+  },
+  {
+   "archivo": "adventure-intro-title-cinematic-epic",
+   "titulo": "Adventure Intro Title",
+   "autor": "nene",
+   "estilo": "Épicas y de cine",
+   "ms": 37068,
+   "bytes": 466027,
+   "sha256": "12ad7fe9582d807edb6894d2e0d68f9f9f5a9c521c0563a16147553c6fe9fc3c",
+   "ficha": "https://opengameart.org/content/adventure-intro-title-cinematic-epic"
+  },
+  {
+   "archivo": "epic-endgame-cinematic",
+   "titulo": "Epic Endgame Cinematic",
+   "autor": "cynicmusic",
+   "estilo": "Épicas y de cine",
+   "ms": 91208,
+   "bytes": 1211179,
+   "sha256": "500cf017e0cf90faa7ee5420e58fa1b82de87dd10e55b85f2ae05c330c84cb71",
+   "ficha": "https://opengameart.org/content/epic-endgame-cinematic"
+  },
+  {
+   "archivo": "a-legend-will-rise-orchestral",
+   "titulo": "A Legend Will Rise",
+   "autor": "CodeManu",
+   "estilo": "Épicas y de cine",
+   "ms": 69642,
+   "bytes": 939167,
+   "sha256": "a5890f42e4881fe187614e909bffed66ba3acc38f3da04b142c5a0948f055be5",
+   "ficha": "https://opengameart.org/content/a-legend-will-rise-orchestral"
+  },
+  {
+   "archivo": "determined-pursuit-epic-orchestra-loop",
+   "titulo": "Determined Pursuit",
+   "autor": "Emma_MA",
+   "estilo": "Épicas y de cine",
+   "ms": 111047,
+   "bytes": 1560569,
+   "sha256": "e21336a486f049c0990252c52df27a554bec8eee7ee02ca6325dfba57b650729",
+   "ficha": "https://opengameart.org/content/determined-pursuit-epic-orchestra-loop"
+  },
+  {
+   "archivo": "the-fridge-is-hungry",
+   "titulo": "The Fridge is Hungry",
+   "autor": "congusbongus",
+   "estilo": "Graciosas y de misterio",
+   "ms": 189205,
+   "bytes": 1998102,
+   "sha256": "0f5b4e6dd6b941b3057b27c379de5c92b56c7c7f529b0b6666b9d87e6b0de362",
+   "ficha": "https://opengameart.org/content/the-fridge-is-hungry"
+  },
+  {
+   "archivo": "comedy-funny-background-song",
+   "titulo": "Comedy Funny Background Song",
+   "autor": "Almitory",
+   "estilo": "Graciosas y de misterio",
+   "ms": 90000,
+   "bytes": 1344901,
+   "sha256": "64132f2421f28d35fbedcb4d970da9fbd59a0dfd44b5978ed0b2643b64f7b31a",
+   "ficha": "https://opengameart.org/content/comedy-funny-background-song"
+  },
+  {
+   "archivo": "difference",
+   "titulo": "Difference",
+   "autor": "Chasersgaming",
+   "estilo": "Graciosas y de misterio",
+   "ms": 74632,
+   "bytes": 712185,
+   "sha256": "0a626d05d1e77db227e13eac3005835d4303aae07c412dd31d9d72fd49ced580",
+   "ficha": "https://opengameart.org/content/difference"
+  },
+  {
+   "archivo": "unsolved-investigation",
+   "titulo": "Unsolved Investigation",
+   "autor": "isaiah658",
+   "estilo": "Graciosas y de misterio",
+   "ms": 48006,
+   "bytes": 407805,
+   "sha256": "5f5042ca7f88c059c44d192832adba197f4e91f97e8fad1a6d7445d704305cb6",
+   "ficha": "https://opengameart.org/content/unsolved-investigation"
+  },
+  {
+   "archivo": "carnival-rides",
+   "titulo": "Carnival Rides",
+   "autor": "Écrivain",
+   "estilo": "Graciosas y de misterio",
+   "ms": 25520,
+   "bytes": 302312,
+   "sha256": "ff2a957462e68c4db6e9b257fb07b4c67b93a63c190c55e46bb307044c4b1ac8",
+   "ficha": "https://opengameart.org/content/carnival-rides"
+  },
+  {
+   "archivo": "creepy",
+   "titulo": "Creepy",
+   "autor": "TokyoGeisha",
+   "estilo": "Graciosas y de misterio",
+   "ms": 89323,
+   "bytes": 1122367,
+   "sha256": "3dac2fc484ea6fc79c66d9a52d0ea2e9eb7a657610f5e9fd270347f217f46caf",
+   "ficha": "https://opengameart.org/content/creepy"
+  },
+  {
+   "archivo": "happy-synths-loop-with-slight-christmas-feeling",
+   "titulo": "Happy Synths",
+   "autor": "3xBlast",
+   "estilo": "Navidad",
+   "ms": 84003,
+   "bytes": 1170516,
+   "sha256": "c870c84aa71afa1ef67df228d2f52876d24ef17320212079d33d69d98358345f",
+   "ficha": "https://opengameart.org/content/happy-synths-loop-with-slight-christmas-feeling"
+  },
+  {
+   "archivo": "christmas-special",
+   "titulo": "Christmas Special",
+   "autor": "Pro Sensory",
+   "estilo": "Navidad",
+   "ms": 114887,
+   "bytes": 1329555,
+   "sha256": "ffbeea92939b1dd1d8fefce4b9cf0d33ee49720a245d6a00824bece8814423b5",
+   "ficha": "https://opengameart.org/content/christmas-special"
+  },
+  {
+   "archivo": "cheerful-christmas-time",
+   "titulo": "Cheerful Christmas Time",
+   "autor": "Tarush Singhal",
+   "estilo": "Navidad",
+   "ms": 111336,
+   "bytes": 1479885,
+   "sha256": "906f1808ab1abf95f7957c4f41c28a06e22c85f3bc80959a9525e16703dcf0a2",
+   "ficha": "https://opengameart.org/content/cheerful-christmas-time"
+  },
+  {
+   "archivo": "winter-wind",
+   "titulo": "Winter Wind",
+   "autor": "wipics",
+   "estilo": "Navidad",
+   "ms": 81789,
+   "bytes": 1095684,
+   "sha256": "46495780fd2c5d61a9d5f3225beab043b99974713b3557528bc344590fcf0119",
+   "ficha": "https://opengameart.org/content/winter-wind"
+  }
+ ]
+}

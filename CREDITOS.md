@@ -1,0 +1,83 @@
+# Créditos
+
+Toda la música es [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.es) y viene de [OpenGameArt](https://opengameart.org). No hace falta citar a nadie, pero gracias a sus autores. Solo se ha igualado el volumen y convertido a OGG.
+
+- [Bossa Nova](https://opengameart.org/content/bossa-nova), de Joth
+- [Shop Theme](https://opengameart.org/content/shop-theme), de CleytonKauffman
+- [Two Left Socks](https://opengameart.org/content/two-left-socks), de congusbongus
+- [Mad Bossa](https://opengameart.org/content/mad-bossa), de Spring Spring
+- [Bossa Shop Theme (Low-Fi)](https://opengameart.org/content/bossa-shop-theme-in-low-fi-and-hd), de SpringySpringo
+- [Bossa Shop Theme](https://opengameart.org/content/bossa-shop-theme-in-low-fi-and-hd), de SpringySpringo
+- [Bossa Town](https://opengameart.org/content/bossa-town), de KarateStudios
+- [Furniture Shop](https://opengameart.org/content/furniture-shop), de SkyleTheFrench
+- [Urban Shop](https://opengameart.org/content/urban-shop), de MintoDog
+- [Chill lofi inspired](https://opengameart.org/content/chill-lofi-inspired), de omfgdude
+- [A cup of tea](https://opengameart.org/content/lofi-compilation), de TAD
+- [Cue](https://opengameart.org/content/lofi-compilation), de TAD
+- [Bartender](https://opengameart.org/content/lofi-compilation), de TAD
+- [Cat caffe](https://opengameart.org/content/lofi-compilation), de TAD
+- [Rainy Forest](https://opengameart.org/content/lofi-compilation), de TAD
+- [Countryside](https://opengameart.org/content/lofi-compilation), de TAD
+- [Oceanside](https://opengameart.org/content/lofi-compilation), de TAD
+- [Florist](https://opengameart.org/content/lofi-compilation), de TAD
+- [Morning rain](https://opengameart.org/content/lofi-compilation), de TAD
+- [November Snow](https://opengameart.org/content/november-snow), de cynicmusic
+- [Lofi hip hop](https://opengameart.org/content/lofi-hip-hop), de omfgdude
+- [Midnight Cruiser](https://opengameart.org/content/midnight-cruiser), de Zane Little Music
+- [Lofi again](https://opengameart.org/content/lofi-again), de omfgdude
+- [Since 2 A.M.](https://opengameart.org/content/since-2-am), de TAD
+- [Broken Glimmers](https://opengameart.org/content/broken-glimmers), de Tsorthan Grove
+- [Chill Main Menu music](https://opengameart.org/content/chill-main-menu-music), de HaelDB
+- [Funky Hip Hop Lofi Jam](https://opengameart.org/content/funky-hip-hop-lofi-jam), de omfgdude
+- [Summer Sunday](https://opengameart.org/content/summer-sunday), de celestialghost8
+- [SummerTown](https://opengameart.org/content/summertown), de LushoGames
+- [Happy Ukelele Island Surfing Theme](https://opengameart.org/content/happy-ukelele-island-surfing-theme), de Tarush Singhal
+- [Bleu](https://opengameart.org/content/bleu), de Loyalty Freak Music
+- [Ukulele Forest](https://opengameart.org/content/ukulele-forest-beginning-loop-and-end), de StarNinjas
+- [Apple Cider](https://opengameart.org/content/apple-cider), de Zane Little Music
+- [Gone Fishin'](https://opengameart.org/content/gone-fishin), de You're Perfect Studio
+- [Happy Adventure](https://opengameart.org/content/happy-adventure-loop), de TinyWorlds
+- [Children's March Theme](https://opengameart.org/content/childrens-march-theme), de CleytonKauffman
+- [Sunset Plains](https://opengameart.org/content/sunset-plains), de Yoiyami
+- [Raspberry Jam](https://opengameart.org/content/raspberry-jam), de congusbongus
+- [Rhythm Factory](https://opengameart.org/content/rhythm-factory), de Zane Little Music
+- [Jazzy blues](https://opengameart.org/content/jazzy-blues), de LushoGames
+- [Funked Up](https://opengameart.org/content/funked-up), de Joth
+- [Rhythm Garden](https://opengameart.org/content/rhythm-garden), de congusbongus
+- [Wednesday Night](https://opengameart.org/content/wednesday-night-funk-fusion), de Zane Little Music
+- [Mocha Frapp](https://opengameart.org/content/mocha-frapp), de Pro Sensory
+- [One Step at a time](https://opengameart.org/content/one-step-at-a-time), de Pro Sensory
+- [Funky House](https://opengameart.org/content/funky-house), de Of Far Different Nature
+- [Winning the Race](https://opengameart.org/content/winning-the-race), de section31
+- [Midnight Drive](https://opengameart.org/content/midnight-drive), de congusbongus
+- [Synth Wave](https://opengameart.org/content/synth-wave), de Pro Sensory
+- [Calm Relax 1](https://opengameart.org/content/calm-relax-1-synthwave-421k), de cynicmusic
+- [Shortcuts](https://opengameart.org/content/shortcuts), de Zane Little Music
+- [The Celebrity](https://opengameart.org/content/dance-music-pack), de Umplix
+- [The Celebrity V2](https://opengameart.org/content/dance-music-pack), de Umplix
+- [Silent Dance Floor](https://opengameart.org/content/dance-music-pack), de Umplix
+- [Twin Layers](https://opengameart.org/content/dance-music-pack), de Umplix
+- [Can't Resist the Groove](https://opengameart.org/content/dance-music-pack), de Umplix
+- [Emotional piano loop](https://opengameart.org/content/emotional-piano-loop), de extenz
+- [Another August](https://opengameart.org/content/another-august), de cynicmusic
+- [Bluebonnet](https://opengameart.org/content/bluebonnet), de Kistol
+- [At Home](https://opengameart.org/content/at-home-orchestral), de Wolfgang_
+- [Waiting II](https://opengameart.org/content/waiting-ii), de Kistol
+- [Sad orchestral theme](https://opengameart.org/content/sad-orchestral-theme), de obscure music
+- [The Field Of Dreams](https://opengameart.org/content/the-field-of-dreams), de pauliuw
+- [New Sunrise](https://opengameart.org/content/new-sunrise), de nene
+- [New Sunrise V2](https://opengameart.org/content/new-sunrise), de nene
+- [Adventure Intro Title](https://opengameart.org/content/adventure-intro-title-cinematic-epic), de nene
+- [Epic Endgame Cinematic](https://opengameart.org/content/epic-endgame-cinematic), de cynicmusic
+- [A Legend Will Rise](https://opengameart.org/content/a-legend-will-rise-orchestral), de CodeManu
+- [Determined Pursuit](https://opengameart.org/content/determined-pursuit-epic-orchestra-loop), de Emma_MA
+- [The Fridge is Hungry](https://opengameart.org/content/the-fridge-is-hungry), de congusbongus
+- [Comedy Funny Background Song](https://opengameart.org/content/comedy-funny-background-song), de Almitory
+- [Difference](https://opengameart.org/content/difference), de Chasersgaming
+- [Unsolved Investigation](https://opengameart.org/content/unsolved-investigation), de isaiah658
+- [Carnival Rides](https://opengameart.org/content/carnival-rides), de Écrivain
+- [Creepy](https://opengameart.org/content/creepy), de TokyoGeisha
+- [Happy Synths](https://opengameart.org/content/happy-synths-loop-with-slight-christmas-feeling), de 3xBlast
+- [Christmas Special](https://opengameart.org/content/christmas-special), de Pro Sensory
+- [Cheerful Christmas Time](https://opengameart.org/content/cheerful-christmas-time), de Tarush Singhal
+- [Winter Wind](https://opengameart.org/content/winter-wind), de wipics
